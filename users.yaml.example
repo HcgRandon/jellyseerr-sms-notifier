@@ -1,0 +1,21 @@
+# User to phone number mapping
+# Each user can have one or more phone numbers
+users:
+  randon:
+    phones:
+      - "+15551234567"  # Mom's phone
+      - "+15559876543"  # Your phone
+
+  mom:
+    phones:
+      - "+15551234567"
+
+  friend:
+    phones:
+      - "+15555555555"
+
+# Notes:
+# - Phone numbers MUST be in E.164 format: +[country code][number]
+# - US numbers: +1XXXXXXXXXX
+# - You can have multiple users map to the same phone number
+# - You can have one user map to multiple phone numbers

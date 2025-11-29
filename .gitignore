@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+
+# Secrets and config
+.env
+users.yaml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
