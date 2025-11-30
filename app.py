@@ -129,12 +129,12 @@ async def webhook(request: Request):
         message_text = data.get('message', '')
 
         # Get media info
-        media = data.get('media', {})
+        media = data.get('media') or {}
         media_type = media.get('media_type', 'unknown')  # movie or tv
         media_status = media.get('status', '')
 
         # Get request info
-        req = data.get('request', {})
+        req = data.get('request') or {}
         requested_by = req.get('requestedBy_username', '')
 
         # Build SMS message based on notification type
